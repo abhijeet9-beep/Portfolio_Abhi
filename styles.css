@@ -69,3 +69,5 @@ dl{background:var(--card);border:1px solid var(--line);border-radius:var(--r);pa
 .stage{background:rgba(12,20,64,.45);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}.stage canvas{width:100%;height:auto}.stage figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0!important;padding:14px 20px;border-top:1px solid var(--line)}
 #pause{font:600 .95rem Figtree,sans-serif;color:var(--ink);background:var(--sun);border:0;border-radius:99px;padding:8px 20px;cursor:pointer}
 @media(max-width:860px){.help{grid-template-columns:1fr}}@media(max-width:640px){.top nav{gap:10px;font-size:.88rem}}
+/* Portrait: neutral studio background */
+.about img{border-radius:var(--r);background:radial-gradient(circle at 50% 34%,#f1f4f9 0%,#d3dae6 52%,#a3aec3 100%)}
