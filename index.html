@@ -3,327 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abhijeet Karn — Automation Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#1a2a6c">
+<title>Abhijeet Karn — Robotics &amp; Automation Engineer</title>
+<meta name="description" content="Robot programming (FANUC, KUKA, ABB, Kawasaki), Siemens PLC in TIA Portal, machine vision and simulation. See real robot cells, from concept to production.">
+<link rel="canonical" href="https://abhijeet9-beep.github.io/Portfolio_Abhi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abhijeet Karn — Robotics &amp; Automation Engineer">
+<meta property="og:description" content="Robot programming (FANUC, KUKA, ABB, Kawasaki), Siemens PLC in TIA Portal, machine vision and simulation. See real robot cells, from concept to production.">
+<meta property="og:url" content="https://abhijeet9-beep.github.io/Portfolio_Abhi/">
+<meta property="og:image" content="https://abhijeet9-beep.github.io/Portfolio_Abhi/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<div class="hazard"></div>
-
-<header class="nav">
-  <div class="nav-inner">
-    <div class="nav-logo">ABHIJEET <span>KARN</span></div>
-    <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="work.html">Work</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="#top">Abhijeet Karn</a>
+  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#help">Services</a><a href="#about">About</a><a href="#career">Career</a><a href="#skills">Skills</a><a class="nav-cta" href="#contact">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero-text">
+    <p class="hello">Abhijeet Karn, Robotics &amp; Automation Engineer</p>
+    <h1>I teach robots to do real work.</h1>
+    <p class="lead">I program industrial robots and Siemens PLCs, connect them to vision and measuring systems, and get the whole cell running on the shop floor.</p>
+    <div class="btns"><a class="btn main" href="#projects">See my robot cells</a><a class="btn" href="#contact">Get in touch</a></div>
   </div>
-</header>
-
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow mono">Status: Ready to engage</div>
-      <h1>Automation<br>Engineer<span class="accent">.</span></h1>
-      <div class="hero-role mono">Industrial Automation &nbsp;|&nbsp; PLC Programming &nbsp;|&nbsp; Robotics &nbsp;|&nbsp; Computer Vision &nbsp;|&nbsp; Virtual Commisioning</div>
-      <p class="hero-desc">I design, program, and commission industrial automation systems, delivering robotic manufacturing cells from concept and simulation to production deployment.</p>
-      <div class="hero-cta">
-        <a href="#contact" class="btn btn-solid">Get in touch</a>
-        <a href="#experience" class="btn btn-ghost">View experience</a>
-      </div>
-      <div class="hero-meta">
-        <div><div class="label">Base</div><div class="value">Lucignano, Italy</div></div>
-        <div><div class="label">Current role</div><div class="value">Automation Engineer @ Kinegge Srl</div></div>
-        <div><div class="label">TECHNOLOGIES</div><div class="value">SCADA · Siemens PLC · ROS2· Computer Vision · CMM · Robotics </div></div>
-      </div>
-    </div>
-    <div class="hero-photo-col">
-      <div class="photo-ring">
-        <img src="images/abhi.jpg" alt="Abhijeet Karn">
-        <div class="photo-tag">Field Tested</div>
-      </div>
-    </div>
-  </div>
+  <figure class="cell">
+    <canvas id="arm" role="img" aria-label="Animated robot arm stacking parts on a pallet, and a humanoid robot carrying them away"></canvas>
+    <figcaption><span id="mode" class="mode">Auto</span><span id="hint">Move your cursor here to take control</span><button id="stop" type="button" aria-pressed="false">Stop</button></figcaption>
+  </figure>
 </section>
-
-<div class="hazard"></div>
-
-<section id="about">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-num mono">00</span>
-      <h2>About</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="about-grid">
-      <div class="about-text">
-        <p><strong>Abhijeet Karn</strong> is a <strong>Automation Engineer </strong> specializing in the end-to-end design, programming, and commissioning of advanced industrial automation solutions. He designs and delivers fully integrated robotic manufacturing cells for assembly, inspection, testing, and material handling, taking projects from concept and simulation through commissioning and production deployment.</p>
-        <p>His expertise spans electrical and control systems, PLC programming with <strong> Siemens TIA Portal, SCADA, OPC UA, </strong> Industrial networking, robot programming, virtual commissioning, and digital simulation. He works with <strong> FANUC, KUKA, ABB, Kawasaki, and DOBOT </strong> robotic platforms, using FANUC RoboGuide, ABB RobotStudio, Kawasaki K-ROSET, KUKA.Sim, DobotStudio, ROS 2, Gazebo, Python, C++, Lua, and MATLAB to develop high-performance automation solutions. His experience also includes integrating <strong> Keyence and SICK </strong> machine vision systems, <strong> CMM metrology, </strong> and mechanical designs created in <strong> SolidWorks </strong> and <strong> CATIA </strong>. From system architecture and software development to on-site commissioning, optimization, and production handover, he delivers reliable, scalable, and production-ready manufacturing systems. </p>
-        <p>He holds an <strong> M.Sc. in Mechatronics Engineering </strong> and a <strong> B.Sc. in Mechanical Engineering </strong> from <strong> Politecnico di Torino, Italy </strong>, following a Diploma in Mechanical Engineering earned in India. He also completed an academic exchange program at the <strong> University of Arkansas, U.S.A </strong>. </p>
-      </div>
-      <div class="panel-box">
-        <h3 class="mono">Languages</h3>
-        <div class="lang-list">
-          <div class="lang-row"><span>English</span><span class="level">Fluent</span></div>
-          <div class="lang-row"><span>Italian</span><span class="level">Professional</span></div>
-          <div class="lang-row"><span>Hindi</span><span class="level">Native</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="wrap" id="projects"><h2>Robot cells I've built</h2><p class="sub">Five projects, from solar panels to quality control.</p><div class="cards"><a class="card big" href="project-2.html"><div class="card-media"><canvas data-scene="sort" width="800" height="500" role="img" aria-label="Animated robot picking batteries from a conveyor under a camera"></canvas></div><div class="card-body"><h3>Vision Sorting Cell for Batteries</h3><p>Vision spots batteries on a moving conveyor and a robot picks them out.</p><ul class="tags"><li>DOBOT</li><li>Machine vision</li><li>PLC</li><li>Conveyor</li></ul><span class="more">See how it works</span></div></a><a class="card" href="project-3.html"><div class="card-media"><canvas data-scene="mill" width="800" height="500" role="img" aria-label="Animated robot loading and unloading a milling machine"></canvas></div><div class="card-body"><h3>Milling Machine Tending Cell</h3><p>A robot loads and unloads milling machines, fed by an automatic warehouse.</p><ul class="tags"><li>FANUC</li><li>Siemens PLC</li><li>Machine tending</li><li>Auto warehouse</li></ul><span class="more">See how it works</span></div></a><a class="card" href="project-1.html"><div class="card-media"><canvas data-scene="solar" width="800" height="500" role="img" aria-label="Animated robot moving solar panels onto a sliding table"></canvas></div><div class="card-body"><h3>Solar Panel Handling Cell</h3><p>A FANUC robot finds, picks and places solar panels using vision and laser sensors.</p><ul class="tags"><li>FANUC</li><li>Siemens PLC</li><li>Vision</li><li>Laser sensors</li></ul><span class="more">See how it works</span></div></a><a class="card" href="project-4.html"><div class="card-media"><canvas data-scene="grind" width="800" height="500" role="img" aria-label="Animated robot changing grippers and holding a part to a grinding wheel"></canvas></div><div class="card-body"><h3>Grinding Cell with Tool Changer</h3><p>A robot that swaps its own grippers to open containers and tend a grinding machine.</p><ul class="tags"><li>Robot cell</li><li>PLC</li><li>Tool changer</li><li>Custom grippers</li></ul><span class="more">See how it works</span></div></a><a class="card" href="project-5.html"><div class="card-media"><canvas data-scene="measure" width="800" height="500" role="img" aria-label="Animated robot placing a bolt in a measuring machine beside a control chart"></canvas></div><div class="card-body"><h3>Automatic Measuring Cell</h3><p>A measuring machine linked to the PLC, SCADA and CNC, so offsets and reports update by themselves.</p><ul class="tags"><li>CMM</li><li>Siemens PLC</li><li>OPC</li><li>SCADA</li><li>CNC</li></ul><span class="more">See how it works</span></div></a></div></section>
+<section class="wrap" id="help"><h2>Where I can help</h2><p class="sub">Bring me in for one part, or for the whole cell.</p>
+  <div class="help"><div><h3>You're planning a cell</h3><p>I simulate the layout, reach and cycle first, so problems show up on a screen and not on your shop floor.</p></div>
+  <div><h3>You need it programmed</h3><p>Robot programs, Siemens PLC logic, SCADA and the communication between them, written to work as one system.</p></div>
+  <div><h3>Your robot needs to see</h3><p>Cameras, laser sensors and measuring machines, connected so parts are found, checked and recorded.</p></div>
+  <div><h3>It runs, but not well</h3><p>I trace faults across robot, PLC, sensors and network, then tune the cell until it runs reliably.</p></div></div>
 </section>
-
-<section id="experience">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-num mono">01</span>
-      <h2>Experience</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="axis-item">
-      <div class="axis-label">AXIS_01<span class="sub">2025 — Present</span></div>
-      <div class="axis-role">
-        <h3>Automation Engineer</h3>
-        <span class="org">Kinegge Srl — Lucignano, Italy</span>
-        <ul>
-          <li>Design, program, and commission industrial automation cells using FANUC, KUKA, ABB, and Kawasaki robots for manufacturing applications.</li>
-          <li>Develop robot motion logic, automation sequences, and multi-device coordination using C++ and Python.</li>
-          <li>Configure and troubleshoot Siemens PLCs, SCADA systems, SINAMICS drives, Pilz safety controllers, and industrial communication networks.</li>
-          <li>Perform virtual validation using ROS 2, Gazebo, and robot simulation tools before on-site deployment.</li>
-          <li>Optimize production performance through commissioning, calibration, debugging, and system integration.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="axis-item">
-      <div class="axis-label">AXIS_02<span class="sub">Jan — Sep 2025</span></div>
-      <div class="axis-role">
-        <h3>Software Developer</h3>
-        <span class="org">Logos01 — Mantova, Italy</span>
-        <ul>
-          <li>Developed robotics control software for FANUC and DOBOT automation systems using Python, C++, Lua, and ROS.</li>
-          <li>Integrated Keyence vision systems and laser sensors for object recognition, dimensional inspection, and automated quality control.</li>
-          <li>Designed perception and motion-control solutions for industrial handling, inspection, and assembly applications.</li>
-          <li>Programmed Siemens PLCs and implemented industrial communication using PROFINET, Modbus, TCP/IP, UDP, and Ethernet.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="axis-item">
-      <div class="axis-label">AXIS_03<span class="sub">Jul — Dec 2024</span></div>
-      <div class="axis-role">
-        <h3>Thesis &amp; Research Intern</h3>
-        <span class="org">Italdesign — Moncalieri, Italy</span>
-        <ul>
-          <li>Developed Python-based engineering tools for data analysis, statistical processing, and automated visualization.</li>
-          <li>Designed simulation workflows using VRED and RViz, integrating physical and virtual environments for system validation.</li>
-          <li>Automated engineering calculations and data-processing pipelines, replacing manual Excel workflows with Python applications.</li>
-          <li>Created a desktop application for engineering data visualization and optimization using Python.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="axis-item">
-      <div class="axis-label">AXIS_04<span class="sub">2024</span></div>
-      <div class="axis-role">
-        <h3>CAD Design Intern</h3>
-        <span class="org">LGC Engineering — Turin, Italy</span>
-        <ul>
-          <li>Designed mechanical components and production tooling using CATIA, SolidWorks, and AutoCAD.</li>
-          <li>Applied GD&amp;T principles to develop manufacturable and production ready mechanical designs.</li>
-          <li>Collaborated with engineering teams to improve product quality, manufacturing feasibility, and design efficiency.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="axis-item">
-      <div class="axis-label">AXIS_05<span class="sub">Oct 2017 — Feb 2021</span></div>
-      <div class="axis-role">
-        <h3>Production Engineer</h3>
-        <span class="org">Maruti Suzuki — Ahmedabad, India</span>
-        <ul>
-          <li>Managed production engineering activities supporting high-volume automotive manufacturing.</li>
-          <li>Designed mechanical components and fixtures while applying GD&amp;T and engineering drawing standards.</li>
-          <li>Performed FEM analysis, quality inspections, and process optimization to improve manufacturing efficiency.</li>
-          <li>Coordinated suppliers, monitored production costs, and supported continuous improvement initiatives.</li>
-        </ul>
-      </div>
-    </div>
-
-  </div>
+<section class="wrap about" id="about">
+  <img src="images/abhijeet.webp" width="800" height="900" loading="lazy" alt="Abhijeet Karn">
+  <div><h2>The person behind the pendant</h2>
+  <p>I like the point where robot, PLC and vision have to agree with each other. That's usually where a project gets difficult, and it's where I do my best work.</p>
+  <p>I studied mechatronics and mechanical engineering at Politecnico di Torino, after three years in production at Suzuki in India. So I also think about the person who has to run the cell once I've gone home.</p>
+  <p>I live in Tuscany and work in English, Italian and Hindi.</p></div>
 </section>
-
-<section id="skills">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-num mono">02</span>
-      <h2>Skills</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <h3 class="mono">Robot Platforms</h3>
-        <div class="chip-row">
-          <span class="chip">FANUC Roboguide</span>
-          <span class="chip">KUKA.Sim</span>
-          <span class="chip">ABB RobotStudio</span>
-          <span class="chip">KAWASAKI K-Roset</span>
-          <span class="chip">DobotStudio Pro</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3 class="mono">Automation &amp; Software</h3>
-        <div class="chip-row">
-          <span class="chip">Siemens TIA Portal</span>
-          <span class="chip">SCADA</span>
-          <span class="chip">Python</span>
-          <span class="chip">C++</span>
-          <span class="chip">Lua</span>
-          <span class="chip">MATLAB</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3 class="mono">Simulation &amp; Vision</h3>
-        <div class="chip-row">
-          <span class="chip">ROS</span>
-          <span class="chip">Gazebo</span>
-          <span class="chip">VRED</span>
-          <span class="chip">Nviz</span>
-          <span class="chip">Sick Vision</span>
-          <span class="chip">Keyence VS Studio</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <h3 class="mono">Design &amp; CAD</h3>
-        <div class="chip-row">
-          <span class="chip">CATIA</span>
-          <span class="chip">SOLIDWORK</span>
-          <span class="chip">AUTOCAD</span>
-          <span class="chip">AUTODESK INVENTOR</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="wrap" id="career"><h2>My path so far</h2><p class="sub">Every robot program is a list of points. This is mine.</p>
+  <div class="path"><div class="rail"><i id="fill"></i><b id="tool"></b></div><ol><li><span class="wp">P[1]</span><div><p class="when">Oct 2017 – Feb 2021</p><h3>Production Engineer</h3><p class="org">Suzuki Motors, Ahmedabad</p><p>Learned manufacturing from the inside: jigs and fixtures, GD&amp;T, FEM analysis, quality and scrap on engine parts.</p></div></li><li><span class="wp">P[2]</span><div><p class="when">Oct 2022 – Mar 2023</p><h3>CAD Design Intern</h3><p class="org">LGC Engineering, Turin</p><p>Designed mechanical parts in CATIA, SolidWorks and AutoCAD, balancing function, cost and how easily they could be made.</p></div></li><li><span class="wp">P[3]</span><div><p class="when">Jul – Dec 2024</p><h3>Thesis and internship</h3><p class="org">Italdesign, Moncalieri</p><p>Replaced manual Excel work with Python tools and built a desktop app for engineering data. Worked with VRED and Nviz simulations.</p></div></li><li><span class="wp">P[4]</span><div><p class="when">Jan – Sep 2025</p><h3>Software Developer</h3><p class="org">Logos01, Mantua</p><p>Programmed FANUC and DOBOT robots, Siemens PLCs and Keyence vision. Built ROS 2 navigation, SLAM and sensor fusion in Gazebo.</p></div></li><li><span class="wp">P[5]</span><div><p class="when">Sep 2025 – now</p><h3>Robotics Engineer</h3><p class="org">Kinegge, Lucignano</p><p>I take robot cells from concept to production: FANUC, KUKA, ABB and Kawasaki robots, Siemens PLCs, CMM, CNC and vision systems.</p></div></li></ol></div>
 </section>
-
-<section id="projects">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-num mono">03</span>
-      <h2>Featured Work</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="work-teaser">
-      <div class="work-teaser-media">
-        <span class="tag mono">Projects</span>
-        <img src="images/fanuc.png" alt="FANUC dual-arm robot cell working on a vehicle body">
-      </div>
-
-      <div class="work-teaser-body">
-        <h3>A closer look at the work</h3>
-        <p>A collection of real-world automation projects covering robotic cell development, PLC programming, computer vision, simulation, and full production deployment from concept to commissioning.</p>
-        <div>
-
-
-        <!-- Project Highlights -->
-<div class="project-highlights">
-    <img src="images/highlight2.png"
-         alt="Project capabilities">
-</div> 
-
-          <a href="work.html" class="btn btn-solid">View Featured Work &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="wrap" id="skills"><h2>What I work with</h2><p class="sub">Pick a menu, like on a teach pendant.</p>
+  <div class="pendant"><div class="keys" role="tablist" aria-label="Skill groups"><button role="tab" id="t0" aria-controls="s0" aria-selected="true">Robots</button><button role="tab" id="t1" aria-controls="s1" aria-selected="false" tabindex=-1>PLC</button><button role="tab" id="t2" aria-controls="s2" aria-selected="false" tabindex=-1>Software</button><button role="tab" id="t3" aria-controls="s3" aria-selected="false" tabindex=-1>Vision</button><button role="tab" id="t4" aria-controls="s4" aria-selected="false" tabindex=-1>Design</button></div><div class="screen"><div role="tabpanel" id="s0" aria-labelledby="t0" class=""><h3>Robots</h3><ul><li>FANUC</li><li>KUKA</li><li>ABB</li><li>Kawasaki</li><li>DOBOT</li><li>RoboGuide</li><li>RobotStudio</li><li>KUKA.Sim</li><li>K-ROSET</li></ul></div><div role="tabpanel" id="s1" aria-labelledby="t1" class="off"><h3>PLC</h3><ul><li>Siemens TIA Portal</li><li>SIMATIC S7</li><li>Ladder / FBD</li><li>SCADA</li><li>PROFINET</li><li>Modbus</li><li>TCP/IP</li><li>OPC UA</li></ul></div><div role="tabpanel" id="s2" aria-labelledby="t2" class="off"><h3>Software</h3><ul><li>ROS 2</li><li>C++</li><li>Python</li><li>Lua</li><li>Gazebo</li><li>MATLAB / Simulink</li><li>Git</li><li>Linux</li></ul></div><div role="tabpanel" id="s3" aria-labelledby="t3" class="off"><h3>Vision</h3><ul><li>Keyence</li><li>SICK</li><li>Laser sensors</li><li>2D and 3D perception</li><li>CMM integration</li></ul></div><div role="tabpanel" id="s4" aria-labelledby="t4" class="off"><h3>Design</h3><ul><li>SolidWorks</li><li>CATIA</li><li>AutoCAD</li><li>Inventor</li><li>GD&amp;T</li><li>FEM</li></ul></div></div></div>
 </section>
-
-<section id="education" class="education">
-  <div class="wrap">
-
-    <div class="section-head">
-      <span class="section-num mono">04</span>
-      <h2>Education</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="edu-item">
-      <div class="edu-left">
-        <h3>M.Sc. Mechatronics Engineering</h3>
-        <span>Politecnico di Torino, ITALY</span>
-      </div>
-      <div class="edu-right">
-        <span class="yr">2025</span>
-        <span class="score">108/110</span>
-      </div>
-    </div>
-
-    <div class="edu-item">
-      <div class="edu-left">
-        <h3>B.Sc. Mechanical Engineering</h3>
-        <span>Politecnico di Torino, ITALY</span>
-      </div>
-      <div class="edu-right">
-        <span class="yr">2023</span>
-        <span class="score">104/110</span>
-      </div>
-    </div>
-
-    <div class="edu-item">
-      <div class="edu-left">
-        <h3>Exchange Program. Mechanical Engineering</h3>
-        <span>University of Arkansas, USA</span>
-      </div>
-      <div class="edu-right">
-        <span class="yr">2022</span>
-        <span class="score">GPA: 4.0/4.0</span>
-      </div>
-    </div>
-
-    <div class="edu-item">
-      <div class="edu-left">
-        <h3>Diploma. Mechanical Engineering</h3>
-        <span>Gujarat Technological University, INDIA </span>
-      </div>
-      <div class="edu-right">
-        <span class="yr">2017</span>
-        <span class="score">CGPA: 9.7/10</span>
-      </div>
-    </div>
-
-  </div>
+<section class="wrap study" id="education">
+  <div><h2>Education</h2><ul class="rows">
+    <li><b>M.Sc. Mechatronics Engineering</b><span>Politecnico di Torino, 2025</span><em>108/110</em></li>
+    <li><b>B.Sc. Mechanical Engineering</b><span>Politecnico di Torino, 2023</span><em>104/110</em></li>
+    <li><b>Exchange, Mechanical Engineering</b><span>University of Arkansas, 2022</span><em>4.0/4.0</em></li>
+    <li><b>Diploma, Mechanical Engineering</b><span>Gujarat Technological University, 2017</span><em>9.07/10</em></li></ul></div>
+  <div><h2>Certificates</h2><ul class="rows">
+    <li><b>SIMATIC Programming 1, TIA Portal</b><span>Siemens SITRAIN, 2026</span></li>
+    <li><b>Advanced Robot Programming, RO04</b><span>FANUC, 2025</span></li>
+    <li><b>Robot Programming, RO03</b><span>FANUC, 2025</span></li>
+    <li><b>Mechanical Associate</b><span>SolidWorks, 2022</span></li></ul></div>
 </section>
-
-<div class="hazard"></div>
-
-<section id="contact" class="contact">
-  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-  <div class="wrap">
-    <div class="eyebrow mono" style="justify-content:center;">Axis parked / ready to engage</div>
-    <h2>Let's build<br>something<span style="color:var(--yellow)">.</span></h2>
-    <p>From concept to commissioning, I build intelligent automation solutions for modern manufacturing. Let's discuss your next project reach out via WhatsApp, email, or LinkedIn.</p>
-    <div class="contact-links">
-      <a href="https://wa.me/393471992531" target="_blank" class="btn btn-whatsapp"> <i class="fab fa-whatsapp"></i> WhatsApp</a>
-      <a href="mailto:abhijeet.karn1463@gmail.com?subject=Project%20Inquiry" class="btn btn-email"> <i class="fas fa-envelope"></i> Email</a>
-      <a href="https://www.linkedin.com/in/abhijeet-karn-062552154/" target="_blank" class="btn btn-linkedin"> <i class="fab fa-linkedin"></i> LinkedIn</a>
-      <a href="https://github.com/abhijeet9-beep" target="_blank" class="btn btn-ghost">  <i class="fab fa-github"></i> GitHub ↗</a>
-    </div>
-  </div>
+<section class="wrap contact" id="contact"><h2>What should your robot do next?</h2><p>Tell me what the machine needs to do, and I'll tell you how I'd approach it.</p>
+  <div class="btns"><a class="btn main" href="mailto:abhijeetkarn1463@gmail.com?subject=Project%20inquiry"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></svg>Email me</a><a class="btn" href="https://wa.me/393471992531" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M380.9 97.1c-41.9-42-97.7-65.1-157-65.1-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480 117.7 449.1c32.4 17.7 68.9 27 106.1 27l.1 0c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3 18.6-68.1-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6zM325.1 300.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6z"/></svg>WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/abhijeet-karn-062552154/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg>LinkedIn</a><a class="btn" href="https://github.com/abhijeet9-beep" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></svg>GitHub</a></div>
 </section>
-
-<footer>
-  <div>© 2026 Abhijeet Karn — Robotics Engineer</div>
-  <div>Lucignano, Italy</div>
-</footer>
-
+</main>
+<footer class="wrap foot"><span>© 2026 Abhijeet Karn</span><a href="#top">Back to top ↑</a></footer>
+<script src="scenes.js"></script>
+<script src="arm.js"></script>
 </body>
 </html>
